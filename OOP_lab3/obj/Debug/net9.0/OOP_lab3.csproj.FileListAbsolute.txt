@@ -1,0 +1,14 @@
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\bin\Debug\net9.0\OOP_lab3.exe
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\bin\Debug\net9.0\OOP_lab3.deps.json
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\bin\Debug\net9.0\OOP_lab3.runtimeconfig.json
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\bin\Debug\net9.0\OOP_lab3.dll
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\bin\Debug\net9.0\OOP_lab3.pdb
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.AssemblyInfoInputs.cache
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.AssemblyInfo.cs
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.csproj.CoreCompileInputs.cache
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.dll
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\refint\OOP_lab3.dll
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.pdb
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\OOP_lab3.genruntimeconfig.cache
+C:\Users\Орест\OneDrive\Desktop\Lab1Sorting\OOP_lab3\OOP_lab3\obj\Debug\net9.0\ref\OOP_lab3.dll
